@@ -245,6 +245,7 @@
 		</Properties>
 		<ChildObjects>
 			<Language>Русский</Language>
+			<DefinedType>Сумма</DefinedType>
 			<Constant>ДневнаяСтавка</Constant>
 			<Catalog>Сотрудники</Catalog>
 			<Catalog>Подразделения</Catalog>

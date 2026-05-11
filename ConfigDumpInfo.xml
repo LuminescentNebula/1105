@@ -1,4 +1,17 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
-	<ConfigVersions/>
+	<ConfigVersions>
+		<Metadata name="Catalog.Подразделения" id="0264c942-6944-4faa-a37b-338ca7d1da63" configVersion="8fc6bec877d4914681ab22c5724e0c3400000000"/>
+		<Metadata name="Catalog.Сотрудники" id="1c41890c-da02-460a-8bd3-0b74477eaf2d" configVersion="a3ce51fca3cdf34690d73833a1ae003800000000">
+			<Metadata name="Catalog.Сотрудники.TabularSection.Подразделения.Attribute.Подразделение" id="36498718-f316-4764-be20-b6ec423642d8"/>
+			<Metadata name="Catalog.Сотрудники.TabularSection.Подразделения" id="de9fdfb2-3a1d-4187-b926-bf9482293176"/>
+		</Metadata>
+		<Metadata name="Configuration.Конфигурация" id="fbc797e0-fcea-44a8-813a-8661c5550a68" configVersion="a4d2a52ab0a3924ea78e12487f80876000000000"/>
+		<Metadata name="Constant.ДневнаяСтавка" id="55983551-8db7-452c-86fe-28b1fe88f17e" configVersion="cfc0f9e7c566bd4baf0be31c141fd6b500000000"/>
+		<Metadata name="DefinedType.Сумма" id="b89768e3-8b3d-4815-8142-afc45322d3ce" configVersion="3f7cf223548fd348a895fc6c12fc537700000000"/>
+		<Metadata name="InformationRegister.ТарифнаяСтавка" id="c7fee204-2116-4987-a8b6-3f26e4b611b2" configVersion="c2974ab562ff2b4689c8d1334146dc0f00000000">
+			<Metadata name="InformationRegister.ТарифнаяСтавка.Resource.ТарифнаяСтавка" id="1c0037a2-5f6b-4fb6-a761-0c89a6c784a8"/>
+		</Metadata>
+		<Metadata name="Language.Русский" id="be4e473f-d9dc-4c4b-8b85-e16135c08bdf" configVersion="a168ea0bc8668742814475a3489c5ebf00000000"/>
+	</ConfigVersions>
 </ConfigDumpInfo>
