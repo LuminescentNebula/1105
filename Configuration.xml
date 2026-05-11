@@ -249,7 +249,11 @@
 			<Constant>ДневнаяСтавка</Constant>
 			<Catalog>Сотрудники</Catalog>
 			<Catalog>Подразделения</Catalog>
+			<Document>НачислениеЗарплаты</Document>
 			<InformationRegister>ТарифнаяСтавка</InformationRegister>
+			<InformationRegister>ГрафикиРаботы</InformationRegister>
+			<ChartOfCalculationTypes>ВидыРасчета</ChartOfCalculationTypes>
+			<CalculationRegister>ОсновныеНачисления</CalculationRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

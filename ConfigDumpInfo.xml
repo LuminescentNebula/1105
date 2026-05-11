@@ -1,15 +1,35 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
 	<ConfigVersions>
-		<Metadata name="Catalog.Подразделения" id="0264c942-6944-4faa-a37b-338ca7d1da63" configVersion="8fc6bec877d4914681ab22c5724e0c3400000000"/>
+		<Metadata name="CalculationRegister.ОсновныеНачисления" id="09b6d6b2-9456-4e09-9605-bd4fd282414b" configVersion="1df35312e0e74e4cb3b0d4eb279b300b00000000">
+			<Metadata name="CalculationRegister.ОсновныеНачисления.Dimension.Подразделение" id="7d4b0178-3396-4f1e-92fb-bd0af44ca369"/>
+			<Metadata name="CalculationRegister.ОсновныеНачисления.Dimension.Сотрудник" id="eed36071-81d4-4e37-ab76-f442c745e556"/>
+			<Metadata name="CalculationRegister.ОсновныеНачисления.Resource.Результат" id="fe75fd37-f7dc-49a7-bf89-46d996be2384"/>
+		</Metadata>
+		<Metadata name="Catalog.Подразделения" id="0264c942-6944-4faa-a37b-338ca7d1da63" configVersion="1a033e600afbe64594d2db4a8530593d00000000"/>
 		<Metadata name="Catalog.Сотрудники" id="1c41890c-da02-460a-8bd3-0b74477eaf2d" configVersion="a3ce51fca3cdf34690d73833a1ae003800000000">
 			<Metadata name="Catalog.Сотрудники.TabularSection.Подразделения.Attribute.Подразделение" id="36498718-f316-4764-be20-b6ec423642d8"/>
 			<Metadata name="Catalog.Сотрудники.TabularSection.Подразделения" id="de9fdfb2-3a1d-4187-b926-bf9482293176"/>
 		</Metadata>
-		<Metadata name="Configuration.Конфигурация" id="fbc797e0-fcea-44a8-813a-8661c5550a68" configVersion="a4d2a52ab0a3924ea78e12487f80876000000000"/>
+		<Metadata name="ChartOfCalculationTypes.ВидыРасчета" id="fc8d73e6-75a0-4db2-90b2-25e9198c1a77" configVersion="dc267a3c2549954ab430561ce06a952d00000000"/>
+		<Metadata name="ChartOfCalculationTypes.ВидыРасчета.Predefined" id="fc8d73e6-75a0-4db2-90b2-25e9198c1a77.2" configVersion="f14f86d4cbb6584f91767b68f92e1c8b00000000"/>
+		<Metadata name="Configuration.Конфигурация" id="fbc797e0-fcea-44a8-813a-8661c5550a68" configVersion="1ca2adf520ccbb4e917d3bf9f78154af00000000"/>
 		<Metadata name="Constant.ДневнаяСтавка" id="55983551-8db7-452c-86fe-28b1fe88f17e" configVersion="cfc0f9e7c566bd4baf0be31c141fd6b500000000"/>
 		<Metadata name="DefinedType.Сумма" id="b89768e3-8b3d-4815-8142-afc45322d3ce" configVersion="3f7cf223548fd348a895fc6c12fc537700000000"/>
-		<Metadata name="InformationRegister.ТарифнаяСтавка" id="c7fee204-2116-4987-a8b6-3f26e4b611b2" configVersion="c2974ab562ff2b4689c8d1334146dc0f00000000">
+		<Metadata name="Document.НачислениеЗарплаты" id="a9df36f5-2c3e-469d-ae59-94ed7f622a06" configVersion="79fa6d3605202b40b563db863c1778b900000000">
+			<Metadata name="Document.НачислениеЗарплаты.TabularSection.ОсновныеНачисления.Attribute.НачалоПериода" id="24c19300-049e-47e2-9eba-a93908eff40c"/>
+			<Metadata name="Document.НачислениеЗарплаты.TabularSection.ОсновныеНачисления.Attribute.Подразделение" id="385458d8-42c8-4b74-b016-6997bf315f69"/>
+			<Metadata name="Document.НачислениеЗарплаты.TabularSection.ОсновныеНачисления.Attribute.Размер" id="3ded3a50-cf21-4169-b8e3-5cdca9c9ac99"/>
+			<Metadata name="Document.НачислениеЗарплаты.TabularSection.ОсновныеНачисления.Attribute.ВидРасчета" id="4dead1fa-6fe7-4e7c-b776-d4fb13033efe"/>
+			<Metadata name="Document.НачислениеЗарплаты.TabularSection.ОсновныеНачисления.Attribute.КонецПериода" id="acf9c182-8ed2-465a-b279-6f6728a99885"/>
+			<Metadata name="Document.НачислениеЗарплаты.TabularSection.ОсновныеНачисления.Attribute.Сотрудник" id="ef50180d-2e7c-4913-8032-a49fa0f45d3f"/>
+			<Metadata name="Document.НачислениеЗарплаты.TabularSection.ОсновныеНачисления" id="f7c58f53-434b-4c38-be19-615774801184"/>
+		</Metadata>
+		<Metadata name="InformationRegister.ГрафикиРаботы" id="66784656-f170-417c-adc6-34a8ad32967b" configVersion="73f44a26c743c44a89b7a331fff4b67100000000">
+			<Metadata name="InformationRegister.ГрафикиРаботы.Dimension.Дата" id="17981578-7ba0-4498-be95-f36d889a2c07"/>
+			<Metadata name="InformationRegister.ГрафикиРаботы.Resource.Часы" id="796c9dd2-6c10-49e3-a18e-00380cf655e1"/>
+		</Metadata>
+		<Metadata name="InformationRegister.ТарифнаяСтавка" id="c7fee204-2116-4987-a8b6-3f26e4b611b2" configVersion="6d165e8e2cffc142ad3204010079cea900000000">
 			<Metadata name="InformationRegister.ТарифнаяСтавка.Resource.ТарифнаяСтавка" id="1c0037a2-5f6b-4fb6-a761-0c89a6c784a8"/>
 		</Metadata>
 		<Metadata name="Language.Русский" id="be4e473f-d9dc-4c4b-8b85-e16135c08bdf" configVersion="a168ea0bc8668742814475a3489c5ebf00000000"/>
